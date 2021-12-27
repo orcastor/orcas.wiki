@@ -1,12 +1,12 @@
 1. meta & data be stored separately
-- provider storage adapter that implementation can be change as you want
+- provide storage adapter that implementation can be change as you want
 
 2. leveled storage by size
-- small size stored into `rocksdb(default)`
-- large size stored into individual files
+- small ones stored into `rocksdb(default)`
+- large ones stored into individual files
 
 3. designed as append-only
-- for WORM scenario(write once read many)
+- for WORM(aka. write-once-read-many) scenario
 - support low-erase-cycle devices
 - ref local files without copy
 
